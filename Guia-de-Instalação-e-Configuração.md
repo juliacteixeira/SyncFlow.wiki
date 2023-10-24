@@ -13,7 +13,7 @@ Antes de prosseguir com a instalação do SyncFlow, certifique-se de que o seu s
 Siga as etapas abaixo para configurar o ambiente de desenvolvimento para o SyncFlow:
 
 1. Clone o repositório SyncFlow do GitHub:
-> git clone https://github.com/seu-usuario/syncflow.git
+> git clone https://github.com/juliacteixeira/SyncFlow
 
 2. Navegue até o diretório do projeto:
 > cd syncflow
