@@ -16,7 +16,6 @@ O SyncFlow é um sistema de gerenciamento de projetos inovador que facilita a co
 
 ## Como Contribuir
 
-Se você deseja contribuir para o projeto SyncFlow, por favor, consulte nossos [guia de contribuição](link_para_a_pagina_de_contribuicao) para obter mais informações sobre como começar.
+Se você deseja contribuir para o projeto SyncFlow, por favor, consulte nossos [guia de contribuição](CONTRIBUTING.md) para obter mais informações sobre como começar.
 
-Para mais detalhes técnicos e instruções de uso, consulte a seção de [documentação](link_para_a_pagina_de_documentacao) em nossa wiki.
 
