@@ -16,6 +16,10 @@ O design do SyncFlow é orientado a componentes para promover a reutilização e
 - Serviços de backend robustos para gerenciamento de dados e lógica de negócios.
 - Camada de comunicação para facilitar a troca de dados em tempo real entre os usuários.
 
+## Implementação de Micro Frontends
+
+Para obter mais informações sobre a implementação de micro frontends no SyncFlow, consulte nossa [página dedicada sobre Micro Frontends](link_para_pagina_microfrontends).
+
 ## Diagrama de Arquitetura
 
 Aqui está um diagrama simplificado que ilustra a arquitetura de alto nível do SyncFlow:
