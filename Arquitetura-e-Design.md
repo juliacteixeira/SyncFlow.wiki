@@ -18,12 +18,12 @@ O design do SyncFlow é orientado a componentes para promover a reutilização e
 
 ## Implementação de Micro Frontends
 
-Para obter mais informações sobre a implementação de micro frontends no SyncFlow, consulte nossa [página dedicada sobre Micro Frontends](link_para_pagina_microfrontends).
+Para obter mais informações sobre a implementação de micro frontends no SyncFlow, consulte nossa [página dedicada sobre Micro Frontends](https://github.com/juliacteixeira/SyncFlow/wiki/Micro-Frontends-no-SyncFlow#micro-frontends-no-syncflow).
 
 ## Diagrama de Arquitetura
 
 Aqui está um diagrama simplificado que ilustra a arquitetura de alto nível do SyncFlow:
 
-[Inserir Diagrama de Arquitetura aqui]
+> - [ ] [Inserir Diagrama de Arquitetura aqui]
 
-Para obter mais detalhes técnicos sobre a arquitetura e o design do SyncFlow, consulte nossa [documentação completa](link_para_pagina_de_documentacao).
+Para obter mais detalhes técnicos sobre a arquitetura e o design do SyncFlow, consulte nossa [documentação completa](https://github.com/juliacteixeira/SyncFlow/wiki#bem-vindo-ao-projeto-syncflow-wiki).
