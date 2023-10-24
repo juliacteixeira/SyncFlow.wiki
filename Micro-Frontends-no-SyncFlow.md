@@ -24,4 +24,4 @@ A incorporação de micro frontends no SyncFlow oferece vários benefícios, inc
 - Melhor capacidade de manutenção e reutilização de código em todo o aplicativo.
 - Separação clara de responsabilidades entre equipes de desenvolvimento, permitindo um desenvolvimento mais rápido e eficiente.
 
-Para obter mais detalhes técnicos sobre a implementação de micro frontends no SyncFlow, consulte nossa [documentação completa](link_para_pagina_de_documentacao).
+Para obter mais detalhes técnicos sobre a implementação de micro frontends no SyncFlow, consulte nossa [documentação completa](https://github.com/juliacteixeira/SyncFlow/wiki#bem-vindo-ao-projeto-syncflow-wiki).
