@@ -27,4 +27,4 @@ O SyncFlow é uma plataforma poderosa de gerenciamento de projetos que facilita 
 - Recebendo feedback e comentários dos clientes sobre o andamento do projeto.
 - Demonstrando transparência e prestação de contas aos clientes.
 
-Para mais detalhes e instruções adicionais sobre o uso eficaz do SyncFlow, consulte nossa [documentação completa](link_para_pagina_de_documentacao).
+Para mais detalhes e instruções adicionais sobre o uso eficaz do SyncFlow, consulte nossa [documentação completa](https://github.com/juliacteixeira/SyncFlow/wiki#bem-vindo-ao-projeto-syncflow-wiki).
