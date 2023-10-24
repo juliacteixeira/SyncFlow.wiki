@@ -16,4 +16,4 @@ A gestão de versões é essencial para controlar e documentar alterações sign
 - Implementação de um sistema de numeração de versão semântica para indicar claramente o escopo das alterações em cada versão.
 - Manutenção de um registro detalhado de notas de versão para informar os usuários sobre as alterações e melhorias em cada atualização.
 
-Para mais detalhes sobre a implantação e gestão de versões do SyncFlow, consulte nossa [documentação completa](https://github.com/juliacteixeira/SyncFlow/wiki/Guia-de-Contribui%C3%A7%C3%A3o#guia-de-contribui%C3%A7%C3%A3o).
+Para mais detalhes sobre a implantação e gestão de versões do SyncFlow, consulte nossa [documentação completa](https://github.com/juliacteixeira/SyncFlow/wiki#bem-vindo-ao-projeto-syncflow-wiki).
