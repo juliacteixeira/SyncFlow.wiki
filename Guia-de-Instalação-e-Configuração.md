@@ -35,7 +35,7 @@ Siga as instruções fornecidas na documentação do MongoDB para configurar e c
 todo
 ***
 
-Para mais detalhes e instruções adicionais, consulte nossa [documentação completa](link_para_pagina_de_documentacao) para obter informações detalhadas sobre a configuração e o uso do SyncFlow.
+Para mais detalhes e instruções adicionais, consulte nossa [documentação completa](https://github.com/juliacteixeira/SyncFlow/wiki#bem-vindo-ao-projeto-syncflow-wiki) para obter informações detalhadas sobre a configuração e o uso do SyncFlow.
 
 
 ***
