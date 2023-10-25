@@ -1,7 +1,6 @@
 
 ## Diretrizes para Mensagens de Commit
-
-Este documento descreve as diretrizes para mensagens de commit, inspiradas nas diretrizes de mensagens de commit do projeto Angular Material - versão seção Commit Message Guidelines.
+Esta página descreve as diretrizes para mensagens de commit, inspiradas nas diretrizes de mensagens de commit do projeto Angular Material - versão seção Commit Message Guidelines.
 
 ### Estrutura da Mensagem de Commit
 
